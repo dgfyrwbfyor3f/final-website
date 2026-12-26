@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0d0d"><meta name="description" content="FRAMEBYVANSH — cinematic filmmaking and aerial cinematography by Vansh Agrawal, Jaipur, India.">
+<title>FRAMEBYVANSH — Film & Visuals</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="header">
+<a class="brand" href="#home" aria-label="FRAMEBYVANSH home"><svg class="brand-camera" width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="#ffffff" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 9.5h5.1l2.1-3h6.6l2.1 3h5.1A2.5 2.5 0 0 1 29 12v12a2.5 2.5 0 0 1-2.5 2.5h-21A2.5 2.5 0 0 1 3 24V12a2.5 2.5 0 0 1 2.5-2.5Z"/><circle cx="16" cy="17.5" r="5.2"/><path d="M24.5 13.2h.2"/></svg><span class="brand-copy">FRAME BY VANSH<small>FILM & VISUALS</small></span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="nav">MENU <span>+</span></button>
+<nav id="nav" aria-label="Main navigation"><a href="#home">HOME</a><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a class="nav-contact" href="#contact">CONTACT</a></nav>
+</header>
+<main>
+<section class="page home" id="home" aria-label="Home">
+<div class="home-intro"><div class="headline-line"><span>INDEPENDENT FILMMAKER</span><span>JAIPUR, INDIA</span></div><h1>FRAMEBYVANSH<span>.</span></h1><p>AN EYE FOR DETAILS. <i>A PASSION FOR PERSPECTIVES.</i></p></div>
+<div class="gallery-wrap"><div class="gallery" id="gallery" aria-label="Film carousel. Drag or swipe to move between films. Keyboard arrow keys also work." tabindex="0"><div class="rail" id="rail"></div></div>
+
+<div class="gallery-meta"><div><span class="overline" id="currentGenre"></span><h2 id="currentTitle"></h2></div><button class="watch" id="watch"><span class="play">▶</span> WATCH FILM</button><span class="counter" id="counter"></span></div></div>
+<footer class="home-footer"><span>ORIGINAL FILMS · FRAMEBYVANSH</span><span class="drag-hint"><span class="mini-line"></span> HOLD &amp; DRAG TO EXPLORE <span class="mini-line"></span></span><button class="sound-switch" id="soundSwitch" aria-label="Toggle carousel sound" aria-pressed="true">SOUND ON</button><a href="#work">EXPLORE WORK <span>↗</span></a></footer>
+</section>
+<section class="page interior" id="work" hidden>
+<div class="intro"><span class="eyebrow">THE PORTFOLIO</span><h1>SELECTED <em>WORK.</em></h1><div class="intro-bottom"><p>Complete films and finished edits. Select a film to watch with sound.</p><span class="demo-note">Six selected films</span></div></div>
+<div class="filters" id="filters" aria-label="Filter projects"></div><div class="project-grid" id="projectGrid"></div>
+<div class="end-cta"><p>Have a story worth telling?</p><a href="#contact">LET'S TALK</a></div>
+</section>
+<section class="page interior" id="about" hidden>
+<div class="intro editorial-intro"><span class="eyebrow">BEHIND THE LENS</span><h1>VANSH <em>AGRAWAL.</em></h1><p>Independent cinematographer, video editor &amp; aerial filmmaker based in Jaipur, India.</p></div>
+<div class="bio-layout">
+ <aside class="bio-sidebar"><span class="eyebrow">FRAMEBYVANSH</span><h2>Visual storytelling, <i>from the ground to the sky.</i></h2><dl class="bio-facts"><div><dt>Based in</dt><dd>Jaipur, Rajasthan</dd></div><div><dt>Focus</dt><dd>Cinematography &amp; editing</dd></div><div><dt>Speciality</dt><dd>Aerial perspectives</dd></div></dl></aside>
+ <div class="bio-main">
+  <article class="bio-section"><h3>Who I am</h3><p>I'm Vansh Agrawal, the filmmaker behind FRAMEBYVANSH. I capture places, people and moments that deserve to be seen differently. My work blends thoughtful composition, movement, light and colour to make visuals that feel cinematic rather than just recorded.</p><p>Originally from Karauli and now based in Jaipur, I draw inspiration from Rajasthan's architecture, culture, streets and landscapes. I also study technology at JECRC University, where I have been involved in student media and event coverage.</p></article>
+  <article class="bio-section"><h3>Experience</h3><p>My hands-on work spans travel and culture films, aerial cinematography, real estate visuals, commercial content and event coverage. I've filmed across Jaipur and Rajasthan, explored the atmosphere of Varanasi, and covered university events and wedding celebrations.</p><p>I work through the entire creative process, from planning and capturing footage to editing, colour grading and preparing the final delivery. My experience with mobile cinematography and drones gives me the flexibility to create dynamic perspectives across different locations and formats.</p></article>
+  <article class="bio-section"><h3>How I work</h3><p>Every project starts with understanding the story. I look for compelling angles and natural movement, then build the edit around rhythm, atmosphere and detail. I use DaVinci Resolve for editing and colour grading, combining ground-level cinematics with aerial footage when the project calls for it.</p><div class="bio-tags"><span>Cinematography</span><span>Drone filmmaking</span><span>Video editing</span><span>Colour grading</span><span>Visual storytelling</span></div></article>
+ </div>
+</div>
+<div class="manifesto bio-manifesto"><span>MY PHILOSOPHY</span><h2>Every frame should <i>feel intentional.</i></h2><p>An eye for details. A passion for perspectives.</p></div>
+</section>
+<section class="page interior" id="services" hidden>
+<div class="intro editorial-intro"><span class="eyebrow">WHAT I CREATE</span><h1>CREATIVE <em>SERVICES.</em></h1><p>From the first shot to the final cut. Cinematic filmmaking, aerial visuals and post-production for brands, spaces, people and stories.</p></div>
+<div class="service-list" id="serviceList"></div>
+<div class="end-cta"><div><p>Have a project in mind?</p><span class="service-scope-note">Quotes are tailored to the shoot, location and final deliverables.</span></div><a href="#contact">GET IN TOUCH</a></div>
+</section>
+<section class="page interior contact" id="contact" hidden>
+<div class="intro editorial-intro"><span class="eyebrow">CONNECT WITH ME</span><h1>LET'S <em>CONNECT.</em></h1><p>Vansh Agrawal · Jaipur, Rajasthan, India</p></div>
+<div class="personal-contact-layout">
+ <div class="contact-note"><span class="eyebrow">PERSONAL CONTACT</span><h2>Find me <i>behind the frame.</i></h2><p>Reach out directly via WhatsApp text, Instagram DM or email.</p><div class="contact-signature">FRAMEBYVANSH<span>.</span></div></div>
+ <div class="contact-directory">
+  <a class="contact-row" href="https://wa.me/917725988486" target="_blank" rel="noopener noreferrer"><div class="contact-symbol"><span aria-hidden="true">WA</span></div><div><span class="contact-label">WhatsApp · Text only</span><strong>+91 77259 88486</strong></div><span class="contact-action">Send a text</span></a>
+  <a class="contact-row" href="https://ig.me/m/framebyvansh" target="_blank" rel="noopener noreferrer"><div class="contact-symbol"><span aria-hidden="true">IG</span></div><div><span class="contact-label">Instagram</span><strong>@framebyvansh</strong></div><span class="contact-action">Send DM</span></a>
+  <a class="contact-row" href="mailto:framebyvansh@gmail.com"><div class="contact-symbol"><span aria-hidden="true">@</span></div><div><span class="contact-label">Email</span><strong>framebyvansh@gmail.com</strong></div><span class="contact-action">Send email</span></a>
+ </div>
+</div>
+</section>
+</main>
+<dialog id="filmDialog"><div class="dialog-header"><div><span class="eyebrow" id="filmGenre"></span><h2 id="filmTitle"></h2></div><button class="close" id="closeFilm" aria-label="Close film">×</button></div><video id="filmVideo" controls playsinline preload="metadata"></video><div class="dialog-bottom"><p id="filmDesc"></p><span id="credit">Filmed by Vansh Agrawal</span></div></dialog>
+<div class="wipe" aria-hidden="true"></div><div id="cursor" aria-hidden="true"></div>
+</body></html>
